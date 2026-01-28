@@ -1,0 +1,241 @@
+{
+  "heading": "G2_Inference",
+  "topics": [
+    {
+      "heading": "Inference",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Read the sentence: <br>\"The boy put on a backpack and walked to the bus stop.\"<br> What can you infer?",
+    "options": [
+      { "text": "The boy is going to school." },
+      { "text": "The boy is going for breakfast." },
+      { "text": "The boy is going to sleep." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Read the sentence: <br>\"Mom turned on the oven and placed a tray inside.\"<br> What can you infer?",
+    "options": [
+      { "text": "Mom is gardening." },
+      { "text": "Mom is watching TV." },
+      { "text": "Mom is baking something." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Which feeling matches the picture? <br><img width='55%' src='./assests/images/1.png'><br> How does the child feel?",
+    "options": [
+      { "text": "Scared" },
+      { "text": "Brave" },
+      { "text": "Bored" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Read the sentence: <br>\"The ground was covered in white, and kids were building a snowman.\"<br> What can you infer?",
+    "options": [
+      { "text": "It is summer." },
+      { "text": "It is winter." },
+      { "text": "It is raining." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Read the sentence: <br>\"The teacher held a pencil and a piece of paper and walked to the board.\"<br> What can you infer?",
+    "options": [
+      { "text": "The teacher is going to write something." },
+      { "text": "The teacher is taking a nap." },
+      { "text": "The teacher is going outside." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Which feeling matches the picture? <br><img width='55%' src='./assests/images/2.png'><br> How does the boy feel?",
+    "options": [
+      { "text": "Sleepy" },
+      { "text": "Excited" },
+      { "text": "Angry" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Read the sentence: <br>\"Liam put on his helmet and climbed onto his bike.\"<br> What can you infer?",
+    "options": [
+      { "text": "Liam is playing soccer." },
+      { "text": "Liam is going swimming." },
+      { "text": "Liam is going for a bike ride." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Read the sentence: <br>\"Bella looked out the window and saw grey clouds covering the sky. She ran to grab her raincoat and boots.\"<br> What can you infer?",
+    "options": [
+      { "text": "Bella wants to play in the snow." },
+      { "text": "Bella thinks it might rain." },
+      { "text": "Bella is going to sleep." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Which feeling matches the picture? <br><img width='55%' src='./assests/images/3.png'><br> How does the child feel?",
+    "options": [
+      { "text": "Confused" },
+      { "text": "Excited" },
+      { "text": "Sad" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Tom’s dog was wagging its tail and jumping up and down when Tom walked through the door. What can you infer about the dog?",
+    "options": [
+      { "text": "The dog is angry." },
+      { "text": "The dog is excited to see Tom." },
+      { "text": "The dog is sleepy." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Sarah saw her brother holding his stomach and groaning. What can you infer about Sarah’s brother?",
+    "options": [
+      { "text": "He might be hungry." },
+      { "text": "He is excited." },
+      { "text": "He is singing." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Which feeling matches the picture? <br><img width='55%' src='./assests/images/4.png'><br> How does the boy feel?",
+    "options": [
+      { "text": "Excited" },
+      { "text": "Happy" },
+      { "text": "Angry" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "The ice cream was melting, and Jake quickly grabbed a spoon. What can you infer about Jake?",
+    "options": [
+      { "text": "He wants to eat the ice cream before it melts." },
+      { "text": "He doesn’t like ice cream." },
+      { "text": "He is putting the ice cream in the freezer." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Lisa’s cat ran under the bed when it heard loud thunder. What can you infer about the cat?",
+    "options": [
+      { "text": "The cat likes thunder." },
+      { "text": "The cat is scared of the thunder." },
+      { "text": "The cat wants to play." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Which feeling matches the picture? <br><img width='55%' src='./assests/images/5.png'><br> How does the girl feel?",
+    "options": [
+      { "text": "Loved" },
+      { "text": "Angry" },
+      { "text": "Sad" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Kevin’s mom was holding a cake, and everyone shouted \"Surprise!\" when Kevin walked in. What can you infer about Kevin?",
+    "options": [
+      { "text": "It is Kevin’s birthday." },
+      { "text": "Kevin is going to school." },
+      { "text": "Kevin is sad." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Anna wore her swimsuit, grabbed her towel, and packed sunscreen. Where is Anna probably going?",
+    "options": [
+      { "text": "To the library." },
+      { "text": "To the swimming pool or beach." },
+      { "text": "To the grocery store." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Which feeling matches the picture? <br><img width='55%' src='./assests/images/6.png'><br> How does the boy feel?",
+    "options": [
+      { "text": "Excited" },
+      { "text": "Scared" },
+      { "text": "Happy" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "After watching a funny movie, Emma couldn’t stop laughing. What can you infer about the movie?",
+    "options": [
+      { "text": "The movie was scary." },
+      { "text": "The movie was boring." },
+      { "text": "The movie was funny." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "Which feeling matches the picture? <br><img width='55%' src='./assests/images/7.png'><br>How does the boy feel?",
+    "options": [
+      { "text": "Lonely" },
+      { "text": "Happy" },
+      { "text": "Angry" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word growled mean?",
+    "options": [
+      { "text": "To smile happily" },
+      { "text": "To make a deep, angry sound" },
+      { "text": "To speak softly" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What does the word trotted mean?",
+    "options": [
+      { "text": "To jump high in the air" },
+      { "text": "To walk or run slowly" },
+      { "text": "To move in a quick, steady way like a horse" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": "Choose the sentence that shows the meaning of widened.",
+    "options": [
+      { "text": "The road widened as it reached the city." },
+      { "text": "The door widened to close tightly." },
+      { "text": "The window widened to become smaller." }
+    ],
+    "answer": 0
+  }
+]
+
+    }
+  ]
+}
